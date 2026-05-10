@@ -57,11 +57,9 @@ class JobicyScraper(BaseScraper):
             for item in jobs_list:
                 title = item.get("jobTitle", "")
 
-                # Basic keyword filtering
-                if (
-                    keyword.lower() not in title.lower()
-                    and keyword.lower() not in item.get("jobDescription", "").lower()
-                ):
+                                # Basic keyword filtering
+                search_text = (title + " " + item.get("jobDescription", "")).lower()
+                if not self.keyword_matches(keyword, search_text):
                     continue
 
                 all_jobs.append(

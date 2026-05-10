@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Programmazione\\Repositories\\JobsScraper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Programmazione\\Repositories\\JobsScraper\\scrapers\\linkedin_scraper.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:scrapers\\linkedin_scraper.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Programmazione\\Repositories\\JobsScraper\\scrapers\\remoteok_scraper.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:scrapers\\remoteok_scraper.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|c:\\Programmazione\\Repositories\\JobsScraper\\scrapers\\base_scraper.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:scrapers\\base_scraper.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Programmazione\\Repositories\\JobsScraper\\main.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:main.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "base_scraper.py",
+              "DocumentMoniker": "c:\\Programmazione\\Repositories\\JobsScraper\\scrapers\\base_scraper.py",
+              "RelativeDocumentMoniker": "scrapers\\base_scraper.py",
+              "ToolTip": "c:\\Programmazione\\Repositories\\JobsScraper\\scrapers\\base_scraper.py",
+              "RelativeToolTip": "scrapers\\base_scraper.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-07T18:00:15.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "remoteok_scraper.py",
+              "DocumentMoniker": "C:\\Programmazione\\Repositories\\JobsScraper\\scrapers\\remoteok_scraper.py",
+              "RelativeDocumentMoniker": "scrapers\\remoteok_scraper.py",
+              "ToolTip": "C:\\Programmazione\\Repositories\\JobsScraper\\scrapers\\remoteok_scraper.py",
+              "RelativeToolTip": "scrapers\\remoteok_scraper.py",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-07T17:56:27.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "linkedin_scraper.py",
+              "DocumentMoniker": "C:\\Programmazione\\Repositories\\JobsScraper\\scrapers\\linkedin_scraper.py",
+              "RelativeDocumentMoniker": "scrapers\\linkedin_scraper.py",
+              "ToolTip": "C:\\Programmazione\\Repositories\\JobsScraper\\scrapers\\linkedin_scraper.py",
+              "RelativeToolTip": "scrapers\\linkedin_scraper.py",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAAAK0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-07T17:44:28.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main.py",
+              "DocumentMoniker": "C:\\Programmazione\\Repositories\\JobsScraper\\main.py",
+              "RelativeDocumentMoniker": "main.py",
+              "ToolTip": "C:\\Programmazione\\Repositories\\JobsScraper\\main.py",
+              "RelativeToolTip": "main.py",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-07T17:43:48.789Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

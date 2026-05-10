@@ -31,7 +31,7 @@ class RSSScraper(BaseScraper):
 
                 for item in items:
                     title = item.find("title").text if item.find("title") else ""
-                    if keyword.lower() not in title.lower():
+                    if not self.keyword_matches(keyword, title):
                         continue
 
                     all_jobs.append(

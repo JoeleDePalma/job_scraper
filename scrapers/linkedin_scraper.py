@@ -41,7 +41,7 @@ class LinkedInScraper(BaseScraper):
         Args:
             max_results: Maximum number of results per search (default 25)
             fetch_details: Whether to fetch full job details (slower, default False)
-        """
+        """ 
         self.max_results = max_results
         self.fetch_details = fetch_details
         self.headers = {
@@ -88,6 +88,7 @@ class LinkedInScraper(BaseScraper):
             logger.info(
                 f"LinkedIn scraper found {len(jobs)} jobs for '{keyword}' in {location}"
             )
+
             return jobs[: self.max_results]
 
         except Exception as e:
@@ -107,6 +108,7 @@ class LinkedInScraper(BaseScraper):
                 job = self._parse_job_card(card, lang)
                 if job:
                     jobs.append(job)
+
             except Exception as e:
                 logger.warning(f"Error parsing job card: {e}")
                 continue
@@ -118,6 +120,7 @@ class LinkedInScraper(BaseScraper):
         # Extract job URN from data attribute
         job_urn = card.get("data-entity-urn", "")
         job_id = None
+
         if job_urn:
             match = re.search(r"jobPosting:(\d+)", job_urn)
             if match:

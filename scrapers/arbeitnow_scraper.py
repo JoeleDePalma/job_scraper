@@ -58,7 +58,7 @@ class ArbeitnowScraper(BaseScraper):
 
                 # Filter by keyword
                 search_text = (title + " " + description + " ".join(tags)).lower()
-                if keyword.lower() not in search_text:
+                if not self.keyword_matches(keyword, search_text):
                     continue
 
                 # Arbeitnow dates are timestamps, e.g. 1698322633

@@ -55,11 +55,8 @@ class JobsColliderScraper(BaseScraper):
                 for entry in feed.entries:
                     title = entry.title
 
-                    # Basic Keyword Matching
-                    if (
-                        keyword.lower() not in title.lower()
-                        and keyword.lower() not in entry.description.lower()
-                    ):
+                                        # Basic Keyword Matching
+                    if not self.keyword_matches(keyword, title) and not self.keyword_matches(keyword, entry.description):
                         continue
 
                     # Published Date Parsing

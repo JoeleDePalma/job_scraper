@@ -185,15 +185,24 @@ class JobScraperOrchestrator:
         diff = (datetime.now() - dt).days
         return diff <= days_window
 
-    def is_relevant_job(self, title: str) -> bool:
-        """Check if job title matches our target keywords"""
-        if not title:
+        def is_relevant_job(self, title: str) -> bool:
+            """Check if job title matches our target keywords using word boundary matching"""
+            if not title:
+                return False
+            title_lower = title.lower()
+            for k in self.keywords:
+                k_lower = k.lower().strip()
+                # For multi-word keywords, check if all words appear
+                words = k_lower.split()
+                if len(words) > 1:
+                    if all(word in title_lower for word in words):
+                        return True
+                else:
+                    # Single words: use word boundary matching
+                    pattern = r'\b' + re.escape(k_lower) + r'\b'
+                    if re.search(pattern, title_lower):
+                        return True
             return False
-        title_lower = title.lower()
-        for k in self.keywords:
-            if k.lower() in title_lower:
-                return True
-        return False
 
     async def process_job_list(self, jobs, lang, lang_count):
         for job in jobs:

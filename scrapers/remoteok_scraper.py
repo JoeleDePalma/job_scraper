@@ -37,9 +37,9 @@ class RemoteOKScraper(BaseScraper):
                 description = item.get('description', '')
                 tags = item.get('tags', [])
                 
-                # Check if keyword matches
+                                # Check if keyword matches
                 search_text = (title + " " + " ".join(tags)).lower()
-                if keyword.lower() not in search_text:
+                if not self.keyword_matches(keyword, search_text):
                     continue
                 
                 # Convert date
